@@ -119,8 +119,9 @@ An interactive Business Intelligence dashboard analysing tourist arrivals, touri
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=wd-isuri&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=wd-isuri&theme=tokyonight&hide_border=true&hide_current_streak=true" alt="GitHub Streak"/>
 </p>
+
 
 
 ## 🤝 Connect With Me

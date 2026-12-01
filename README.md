@@ -39,10 +39,10 @@ Information Systems Undergraduate | Full-Stack Development | Business Analysis |
 
 ### Programming Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Frontend Development
 
@@ -55,12 +55,13 @@ Information Systems Undergraduate | Full-Stack Development | Business Analysis |
 ### Backend & Databases
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
 
 ### Business Analysis & Business Intelligence
 
@@ -113,37 +114,6 @@ An interactive Business Intelligence dashboard analysing tourist arrivals, touri
 
 **Tools:** Power BI, Power Query, DAX, Microsoft Excel.
 [View Repository](https://github.com/wd-isuri/Sri-Lanka-Tourism-Performance-Analysis)
-
-
----
-
-
-## 📜 Certifications
-
-### Completed
-
-- **Strategic Business Analysis Essentials**  
-  Project Management Institute | 2026
-
-- **Career Essentials in Software Development**  
-  Microsoft & LinkedIn | 2026
-
-- **Python for Beginners**  
-  University of Moratuwa | 2026
-
-- **Professional English & IT**  
-  Aquinas College of Higher Studies | 2023
-
-### Currently Pursuing
-
-- **Career Essentials in Business Analysis**  
-  Microsoft & LinkedIn | In Progress
-
-- **Python Programming**  
-  University of Moratuwa | In Progress
-
----
-
 
 
 ## 📈 GitHub Activity

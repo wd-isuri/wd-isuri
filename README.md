@@ -117,12 +117,33 @@ An interactive Business Intelligence dashboard analysing tourist arrivals, touri
 
 ---
 
+
 ## 📜 Certifications
 
-- Strategic Business Analysis Essentials
-- Career Essentials in Software Development by Microsoft and LinkedIn
+### Completed
+
+- **Strategic Business Analysis Essentials**  
+  Project Management Institute | 2026
+
+- **Career Essentials in Software Development**  
+  Microsoft & LinkedIn | 2026
+
+- **Python for Beginners**  
+  University of Moratuwa | 2026
+
+- **Professional English & IT**  
+  Aquinas College of Higher Studies | 2023
+
+### Currently Pursuing
+
+- **Career Essentials in Business Analysis**  
+  Microsoft & LinkedIn | In Progress
+
+- **Python Programming**  
+  University of Moratuwa | In Progress
 
 ---
+
 
 
 ## 📈 GitHub Activity

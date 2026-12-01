@@ -1,5 +1,13 @@
 
-<h1 align="center">Hi 👋, I'm Isuri Wickramarachchi</h1>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=200&section=header&text=Isuri%20Wickramarachchi&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Information+Systems+Undergraduate;Full-Stack+Development;Business+Analysis;UI%2FUX+Design;Business+Intelligence"/>
+</p>
+
 
 <h3 align="center">
 Information Systems Undergraduate | Full-Stack Development | Business Analysis | UI/UX Design
@@ -104,6 +112,8 @@ A preschool management platform supporting student management, progress tracking
 An interactive Business Intelligence dashboard analysing tourist arrivals, tourism earnings and source market trends to support strategic decision-making.
 
 **Tools:** Power BI, Power Query, DAX, Microsoft Excel.
+[View Repository](https://github.com/wd-isuri/Sri-Lanka-Tourism-Performance-Analysis)
+
 
 ---
 
@@ -114,17 +124,13 @@ An interactive Business Intelligence dashboard analysing tourist arrivals, touri
 
 ---
 
-## 📈 GitHub Statistics
+
+## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wd-isuri&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com?user=wd-isuri&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wd-isuri&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
 
 ## 🤝 Connect With Me
 
